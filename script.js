@@ -8,70 +8,70 @@ const products = [
         name: "Wireless Earbuds Pro",
         price: 1799,
         oldPrice: 2999,
-        image: "images/earbuds.jpg"
+        image: "earbuds.jpg"
     },
     {
         id: 2,
         name: "Smart Watch Series 9",
         price: 2999,
         oldPrice: 4599,
-        image: "images/smartwatch.jpg"
+        image: "smartwatch.jpg"
     },
     {
         id: 3,
         name: "Premium Smartphone",
         price: 45999,
         oldPrice: 52999,
-        image: "images/phone.jpg"
+        image: "phone.jpg"
     },
     {
         id: 4,
         name: "Fast Charger 33W",
         price: 699,
         oldPrice: 999,
-        image: "images/charger.jpg"
+        image: "charger.jpg"
     },
     {
         id: 5,
         name: "Power Bank 20000mAh",
         price: 1099,
         oldPrice: 1999,
-        image: "images/powerbank.jpg"
+        image: "powerbank.jpg"
     },
     {
         id: 6,
         name: "Wireless Headphones",
         price: 2499,
         oldPrice: 3499,
-        image: "images/headphones.jpg"
+        image: "headphones.jpg"
     },
     {
         id: 7,
         name: "Premium Mobile Cover",
         price: 499,
         oldPrice: 999,
-        image: "images/cover.jpg"
+        image: "cover.jpg"
     },
     {
         id: 8,
         name: "Bluetooth Speaker",
         price: 1999,
         oldPrice: 2999,
-        image: "images/speaker.jpg"
+        image: "speaker.jpg"
     },
     {
         id: 9,
         name: "Fast Charging Cable",
         price: 399,
         oldPrice: 699,
-        image: "images/cable.jpg"
+        image: "cable.jpg"
     },
     {
         id: 10,
         name: "Everyday Smartphone",
         price: 32999,
         oldPrice: 37999,
-        image: "images/phone2.jpg"
+        image: "phone2.jpg"
     }
 ];
 
